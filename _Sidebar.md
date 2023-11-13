@@ -12,7 +12,7 @@
 - [🎒 백로그](https://irradiated-vision-fa3.notion.site/e80009ddb36f4cfe8a478b4cad2a736c?v=c808cd4d367e46858d6d5e60dbfc91a3&pvs=4)
 - [🪡 와이어프레임](https://www.figma.com/file/So0dy7hdXBNecvdX3U483t/%ED%8E%98%EC%9D%B4%EC%A7%80?type=whiteboard&node-id=14%3A274&t=qghhoE51RLz7FxMM-1)
 - [🖼️ 디자인](https://www.figma.com/file/G12sqEUUo68cH5imCX5x8Y/PROTOTYPe?type=design&node-id=0%3A1&mode=design&t=l1FbtEO6cdScF1HM-1)
-
+- [API 명세서](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 ## 개발 일지
 - [🤠 데일리 스크럼](https://irradiated-vision-fa3.notion.site/5a79f19a0d6149c38b70991967e46864?v=76668287d5ed48a98dec036bddaa3d00&pvs=4)
