@@ -17,4 +17,9 @@
 ## 개발 일지
 - [🤠 데일리 스크럼](https://irradiated-vision-fa3.notion.site/5a79f19a0d6149c38b70991967e46864?v=76668287d5ed48a98dec036bddaa3d00&pvs=4)
 - [🧑‍🏫 멘토링 일지](https://irradiated-vision-fa3.notion.site/4e071512090a4d34b2ce4c8e8f0054a6?v=73af40be293c4c47a6e91d5b01488c97&pvs=4)
+
+## 데일리스크럼
+
+- [💖 2주차](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/2%EC%A3%BC%EC%B0%A8-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 <br/>
