@@ -16,6 +16,7 @@
 ## 아키텍처
 - [API 명세서](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/API-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [ERD](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/ERD)
+- [인프라](https://www.notion.so/2ce8ce5395124624bd2dc104e09f2ce0)
 
 ## 데일리스크럼
 
