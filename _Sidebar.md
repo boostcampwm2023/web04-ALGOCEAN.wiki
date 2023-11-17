@@ -26,5 +26,5 @@
 ## 개발 일지
 
 - [🧑‍🏫 멘토링 일지](https://irradiated-vision-fa3.notion.site/4e071512090a4d34b2ce4c8e8f0054a6?v=73af40be293c4c47a6e91d5b01488c97&pvs=4)
-
+- [🛠️ 개발일지](https://www.notion.so/ef42e7fa55a040de99ad082c96d4e83f?v=9abb37aa834d4695856652e9e6e9b644)
 <br/>
