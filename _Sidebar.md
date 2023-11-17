@@ -8,7 +8,7 @@
 
 ## 기획
 
-- 💡 기획서 (업데이트 예정)
+- [💡 기획서](https://www.notion.so/3acb0389ed8d4f989eb9b0544b9f3eba?v=d21298313c5d4977af18545b1bc04293) 
 - [🎒 백로그](https://irradiated-vision-fa3.notion.site/e80009ddb36f4cfe8a478b4cad2a736c?v=c808cd4d367e46858d6d5e60dbfc91a3&pvs=4)
 - [🪡 와이어프레임](https://www.figma.com/file/So0dy7hdXBNecvdX3U483t/%ED%8E%98%EC%9D%B4%EC%A7%80?type=whiteboard&node-id=14%3A274&t=qghhoE51RLz7FxMM-1)
 - [🖼️ 디자인](https://www.figma.com/file/G12sqEUUo68cH5imCX5x8Y/PROTOTYPe?type=design&node-id=0%3A1&mode=design&t=l1FbtEO6cdScF1HM-1)
