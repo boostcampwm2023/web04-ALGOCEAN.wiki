@@ -2,7 +2,7 @@
 
 ## TEAM : 강서(대문)구
 
-- [🙌 팀 소개](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%F0%9F%99%8C-%ED%8C%80-%EC%86%8C%EA%B0%9C)
+- [🙌 팀 구성인원 및 문화 소개](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%F0%9F%99%8C-%ED%8C%80-%EC%86%8C%EA%B0%9C)
 - [⚙️ 팀 개발 규칙](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%E2%9A%99%EF%B8%8F-%EA%B0%9C%EB%B0%9C-%EA%B7%9C%EC%B9%99)
 
 
