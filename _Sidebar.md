@@ -63,6 +63,13 @@
 
 - [[지은&지호] styled‐component : ThemeProvider](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80&%EC%A7%80%ED%98%B8%5D-styled%E2%80%90component-:-ThemeProvider)
 
+- [[지호] 문서에디터 (react‐draft‐wysiwyg)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-%EB%AC%B8%EC%84%9C%EC%97%90%EB%94%94%ED%84%B0-(react%E2%80%90draft%E2%80%90wysiwyg))
+- [[지호] Vite Proxy 설정](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-Vite-Proxy-%EC%84%A4%EC%A0%95)
+- [[지호] 임시글 저장](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-%EC%9E%84%EC%8B%9C%EA%B8%80-%EC%A0%80%EC%9E%A5)
+- [[지호] Naver Cloud Platform 사진 업로드](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-Naver-Cloud-Platform-%EC%82%AC%EC%A7%84-%EC%97%85%EB%A1%9C%EB%93%9C)
+- [[지호] React‐Query](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-React%E2%80%90Query)
+- [[지호] sweetalert2](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-sweetalert2)
+
 - [[태호] prisma transaction 공식문서 정리](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-prisma-transaction-%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C-%EC%A0%95%EB%A6%AC)
 - [[태호] MySQL 보안설정](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-MySQL-%EB%B3%B4%EC%95%88%EC%84%A4%EC%A0%95)
 - [[태호] Prisma ORM 쿼리 최적화](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-Prisma-ORM-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
