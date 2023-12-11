@@ -43,6 +43,11 @@
 - [[태호] Prisma ORM 쿼리 최적화](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-Prisma-ORM-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [[태호] 답변 알림 API 구현방식](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-%EB%8B%B5%EB%B3%80-%EC%95%8C%EB%A6%BC-API-%EA%B5%AC%ED%98%84%EB%B0%A9%EC%8B%9D)
 - [[태호] e2e (feat.multiple env 사용 시도)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-e2e-(feat.multiple-env-%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%8F%84))
+- [[지은] Github Merge 에러](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-Github-Merge-%EC%97%90%EB%9F%AC)
+- [[지은] Outlet을 활용한 중첩 라우팅 구현](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-Outlet%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A4%91%EC%B2%A9-%EB%9D%BC%EC%9A%B0%ED%8C%85-%EA%B5%AC%ED%98%84)
+- [[지은] 잊을만 하면 나타나는 전남친 같은 놈 CORS](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-%EC%9E%8A%EC%9D%84%EB%A7%8C-%ED%95%98%EB%A9%B4-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EC%A0%84%EB%82%A8%EC%B9%9C-%EA%B0%99%EC%9D%80-%EB%86%88-CORS)
+
+- [[지은&지호] styled‐component : ThemeProvider](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80&%EC%A7%80%ED%98%B8%5D-styled%E2%80%90component-:-ThemeProvider)
 
 ## 멘토링 일지
 
