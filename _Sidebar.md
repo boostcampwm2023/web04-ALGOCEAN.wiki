@@ -46,6 +46,10 @@
 - [[지은] Github Merge 에러](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-Github-Merge-%EC%97%90%EB%9F%AC)
 - [[지은] Outlet을 활용한 중첩 라우팅 구현](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-Outlet%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A4%91%EC%B2%A9-%EB%9D%BC%EC%9A%B0%ED%8C%85-%EA%B5%AC%ED%98%84)
 - [[지은] 잊을만 하면 나타나는 전남친 같은 놈 CORS](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-%EC%9E%8A%EC%9D%84%EB%A7%8C-%ED%95%98%EB%A9%B4-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EC%A0%84%EB%82%A8%EC%B9%9C-%EA%B0%99%EC%9D%80-%EB%86%88-CORS)
+- [[지은] SVG 파일을 react component처럼 사용하기 (feat. svgr)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-SVG-%ED%8C%8C%EC%9D%BC%EC%9D%84-react-component%EC%B2%98%EB%9F%BC-%EC%82%AC%EC%9A%A9%ED%95%98%EA%B8%B0-(feat.-svgr))
+- [[지은] 브라우저에서 안전하게 token 보관하기](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-%EB%B8%8C%EB%9D%BC%EC%9A%B0%EC%A0%80%EC%97%90%EC%84%9C-%EC%95%88%EC%A0%84%ED%95%98%EA%B2%8C-token-%EB%B3%B4%EA%B4%80%ED%95%98%EA%B8%B0)
+- [[지은] axios interceptor를 통해 사용자 인증 유지하기](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-axios-interceptor%EB%A5%BC-%ED%86%B5%ED%95%B4-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%EC%A6%9D-%EC%9C%A0%EC%A7%80%ED%95%98%EA%B8%B0)
+- [[지은] 네가 구운 쿠키~🍪🎵 나는 저장 못하지 (Cross origin에서 쿠키 다루기)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-%EB%84%A4%EA%B0%80-%EA%B5%AC%EC%9A%B4-%EC%BF%A0%ED%82%A4~%F0%9F%8D%AA%F0%9F%8E%B5%C2%A0%EB%82%98%EB%8A%94-%EC%A0%80%EC%9E%A5-%EB%AA%BB%ED%95%98%EC%A7%80-(Cross-origin%EC%97%90%EC%84%9C-%EC%BF%A0%ED%82%A4-%EB%8B%A4%EB%A3%A8%EA%B8%B0))
 
 - [[지은&지호] styled‐component : ThemeProvider](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80&%EC%A7%80%ED%98%B8%5D-styled%E2%80%90component-:-ThemeProvider)
 
