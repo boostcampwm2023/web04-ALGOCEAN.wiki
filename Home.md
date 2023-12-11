@@ -1,7 +1,7 @@
 
 # 🌊 ALGOCEAN
 
-<img width="700" alt="banner" src="https://github.com/boostcampwm2023/web04-ALGOCEAN/assets/97934878/d75e7101-6a0f-41b2-83a6-d1a6b0bacf61">
+<img width="1093" src="https://github.com/boostcampwm2023/web04-ALGOCEAN/assets/97934878/73402cfa-0c98-4c46-847d-fac454c773a8">
 
 > 알고리즘 문제 질문 플랫폼
 
