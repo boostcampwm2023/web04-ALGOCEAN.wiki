@@ -38,11 +38,19 @@
 
 
 ## 개발 일지
-- [[태호] prisma transaction 공식문서 정리](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-prisma-transaction-%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C-%EC%A0%95%EB%A6%AC)
-- [[태호] MySQL 보안설정](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-MySQL-%EB%B3%B4%EC%95%88%EC%84%A4%EC%A0%95)
-- [[태호] Prisma ORM 쿼리 최적화](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-Prisma-ORM-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
-- [[태호] 답변 알림 API 구현방식](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-%EB%8B%B5%EB%B3%80-%EC%95%8C%EB%A6%BC-API-%EA%B5%AC%ED%98%84%EB%B0%A9%EC%8B%9D)
-- [[태호] e2e (feat.multiple env 사용 시도)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-e2e-(feat.multiple-env-%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%8F%84))
+
+- [[승규] 백엔드 초기 설정](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-%EB%B0%B1%EC%97%94%EB%93%9C-%EC%B4%88%EA%B8%B0-%EC%84%A4%EC%A0%95)
+- [[승규] nginx에 FE 배포](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-nginx%EC%97%90-FE-%EB%B0%B0%ED%8F%AC)
+- [[승규] jenkins 구성](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-jenkins-%EA%B5%AC%EC%84%B1)
+- [[승규] nginx 로그 간단 분석](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-nginx-%EB%A1%9C%EA%B7%B8-%EA%B0%84%EB%8B%A8-%EB%B6%84%EC%84%9D)
+- [[승규] OAuth2 사용자와 일반 사용자를 고려한 회원가입, 로그인 구현](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-OAuth2-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%99%80-%EC%9D%BC%EB%B0%98-%EC%82%AC%EC%9A%A9%EC%9E%90%EB%A5%BC-%EA%B3%A0%EB%A0%A4%ED%95%9C-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85,-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%EA%B5%AC%ED%98%84)
+- [[승규] jwt exploit(해킹) 예시](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-jwt-exploit(%ED%95%B4%ED%82%B9)-%EC%98%88%EC%8B%9C)
+- [[승규] 급상승 게시물 API 구현방식](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-%EA%B8%89%EC%83%81%EC%8A%B9-%EA%B2%8C%EC%8B%9C%EB%AC%BC-API-%EA%B5%AC%ED%98%84%EB%B0%A9%EC%8B%9D)
+- []()
+- []()
+- []()
+- []()
+
 - [[지은] Github Merge 에러](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-Github-Merge-%EC%97%90%EB%9F%AC)
 - [[지은] Outlet을 활용한 중첩 라우팅 구현](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-Outlet%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A4%91%EC%B2%A9-%EB%9D%BC%EC%9A%B0%ED%8C%85-%EA%B5%AC%ED%98%84)
 - [[지은] 잊을만 하면 나타나는 전남친 같은 놈 CORS](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-%EC%9E%8A%EC%9D%84%EB%A7%8C-%ED%95%98%EB%A9%B4-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EC%A0%84%EB%82%A8%EC%B9%9C-%EA%B0%99%EC%9D%80-%EB%86%88-CORS)
@@ -52,6 +60,12 @@
 - [[지은] 네가 구운 쿠키~🍪🎵 나는 저장 못하지 (Cross origin에서 쿠키 다루기)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-%EB%84%A4%EA%B0%80-%EA%B5%AC%EC%9A%B4-%EC%BF%A0%ED%82%A4~%F0%9F%8D%AA%F0%9F%8E%B5%C2%A0%EB%82%98%EB%8A%94-%EC%A0%80%EC%9E%A5-%EB%AA%BB%ED%95%98%EC%A7%80-(Cross-origin%EC%97%90%EC%84%9C-%EC%BF%A0%ED%82%A4-%EB%8B%A4%EB%A3%A8%EA%B8%B0))
 
 - [[지은&지호] styled‐component : ThemeProvider](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80&%EC%A7%80%ED%98%B8%5D-styled%E2%80%90component-:-ThemeProvider)
+
+- [[태호] prisma transaction 공식문서 정리](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-prisma-transaction-%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C-%EC%A0%95%EB%A6%AC)
+- [[태호] MySQL 보안설정](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-MySQL-%EB%B3%B4%EC%95%88%EC%84%A4%EC%A0%95)
+- [[태호] Prisma ORM 쿼리 최적화](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-Prisma-ORM-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
+- [[태호] 답변 알림 API 구현방식](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-%EB%8B%B5%EB%B3%80-%EC%95%8C%EB%A6%BC-API-%EA%B5%AC%ED%98%84%EB%B0%A9%EC%8B%9D)
+- [[태호] e2e (feat.multiple env 사용 시도)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-e2e-(feat.multiple-env-%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%8F%84))
 
 ## 멘토링 일지
 
