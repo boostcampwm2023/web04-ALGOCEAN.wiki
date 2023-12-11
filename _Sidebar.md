@@ -42,6 +42,7 @@
 - [[태호] MySQL 보안설정](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-MySQL-%EB%B3%B4%EC%95%88%EC%84%A4%EC%A0%95)
 - [[태호] Prisma ORM 쿼리 최적화](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-Prisma-ORM-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
 - [[태호] 답변 알림 API 구현방식](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-%EB%8B%B5%EB%B3%80-%EC%95%8C%EB%A6%BC-API-%EA%B5%AC%ED%98%84%EB%B0%A9%EC%8B%9D)
+- [[태호] e2e (feat.multiple env 사용 시도)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-e2e-(feat.multiple-env-%EC%82%AC%EC%9A%A9-%EC%8B%9C%EB%8F%84))
 
 ## 멘토링 일지
 
