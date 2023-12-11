@@ -82,6 +82,9 @@
 
 ## 멘토링 일지
 
-- [🧑‍🏫 멘토링 일지](https://irradiated-vision-fa3.notion.site/4e071512090a4d34b2ce4c8e8f0054a6?v=73af40be293c4c47a6e91d5b01488c97&pvs=4)
-
+- [🏫 Week1 멘토링 일지](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/week1-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+- [👨‍🏫 Week2 멘토링 일지](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/week2-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+- [🎓 Week3 멘토링 일지](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/week3-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+- [🙈 Week4 멘토링 일지](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/week4-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
+- [🙊 Week5 멘토링 일지](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/week5-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%9D%BC%EC%A7%80)
 <br/>
