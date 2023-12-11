@@ -11,7 +11,30 @@
 > 
 - [[Github Repository](https://github.com/boostcampwm2023/web04-ALGOCEAN)](https://github.com/boostcampwm2023/web04-ALGOCEAN)
 - [[Github Project](https://github.com/orgs/boostcampwm2023/projects/65)](https://github.com/orgs/boostcampwm2023/projects/65)
-- [[API 명세](https://www.notion.so/1f66bb0d22374b939939e0bec0331ce0?pvs=21)](https://www.notion.so/1f66bb0d22374b939939e0bec0331ce0?pvs=21)
+### API 명세
+URL | URI | Method | Description | Querystring | Request Body | Response Body | 비고 (Status Code 외)
+-- | -- | -- | -- | -- | -- | -- | --
+/questions | /questions/lists | GET | 페이지 별 질문 리스트 (필터링, 정렬, 검색 가능)  page는 1, sortByCreatedAt는 desc가 기본값임  일부 Querystring만 전달해도 됨 | tag, programmingLanguage, isAdopted, page, sortByCreatedAt,sortByViewCount,sortByLikeCount, title |   | { [{ id, title, nickname, tag(문제 사이트), createdAt, programmingLanguage, isAdopted, viewCount, likeCount }, ...] }, totalPage} | 200, 500
+/questions | /questions/finds/:title  삭제 예정  질문 리스트랑 통합했지만 호환성을 위해 내비 둠 이 API 사용하는 곳이 있다면 변경해주세요 | GET | 질문 검색 title을 포함하고 있는 질문들의 리스트를 반환  page는 1이 기본 값 | page |   | [{ id, title, nickname, tag(문제 사이트), createdAt, programmingLanguage, isAdopted, viewCount, likeCount }, ...] | 200, 500
+/questions | /questions/today | GET | 오늘의 질문 |   |   |   | redirect(302)
+/questions | /questions/hot | GET | 급상승 질문 |   |   |   | redirect(302)
+/questions | /questions/random | GET | 랜덤 질문 |   |   |   | redirect(302)
+/questions | /questions | POST | 질문 등록 |   | { title, content, tag, programmingLanguage, originalLink, draftId } | {id} | 201, 400
+/questions | /questions/:questionId | GET | 단일 질문 보기 |   |   | { id, title, nickname, tag(문제 사이트), createdAt, programmingLanguage, isAdopted, viewCount, likeCount, isLiked } | 200, 404
+/questions | /questions/:questionId | PUT | 질문 수정 |   | { title, content, tag, programmingLanguage, originalLink } |   | 200, 400, 404
+/questions | /questions/:questionId | DELETE | 질문 삭제 |   |   |   | 채택 안 한 것만 삭제 가능
+/questions | /questions/drafts | POST | 임시글 생성 |   |   | {id} | 201, 500
+/questions | /questions/drafts/:id | GET | 임시글 읽기 |   | { title, content, tag, programmingLanguage, originalLink } | {id} | 201, 500
+/questions | /questions/drafts/:id | PUT | 임시글 업데이트 |   | { title, content, tag, programmingLanguage, originalLink } |   | 200, 500
+/questions | /questions/drafts/:id | DELETE | 임시글 삭제 |   |   |   | 200
+/answers | /answers/:questionId | GET | 질문별 답변 목록 |   |   | [{ userId, nickname, answerId, content, videoLink, isAdopted, createdAt, isLiked }, ...] | 200, 404
+/answers | /answers | POST | 답변 등록 |   | { content, videoLink } |   | 201, 400
+/answers | /answers/:answerId | PUT | 답변 수정 |   | { content, videoLink } |   | 200, 400, 404
+/answers | /answers/:answerId | DELETE | 답변 삭제 |   |   |   | 200, 400
+/answers | /answers/adopt | POST | 답변 채택 |   | { answerId } |   |  
+/likes | /likes | POST | 좋아요 |   | { type: "question" 또는 "answer", id } | {1 또는 0} | 200 또는 201
+
+</details>
 
 > **FE**
 > 
@@ -113,7 +136,7 @@
     - subnet을 사용해서 얻는 장점을 고민해보자
 - 개발 phase 나누기 local, dev, (test), prod
 - 버전 태깅 (태그를 통한 릴리즈 작성)
-- 
+
 
 ### **✔️ 체크리스트**
 
