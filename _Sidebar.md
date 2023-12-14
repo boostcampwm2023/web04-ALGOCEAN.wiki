@@ -63,6 +63,7 @@
 
 <details>
 <summary>more</summary>
+
 - [styled‐component : ThemeProvider](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80&%EC%A7%80%ED%98%B8%5D-styled%E2%80%90component-:-ThemeProvider)
 - [검색 엔진 최적화 (SEO)](<https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-%EA%B2%80%EC%83%89-%EC%97%94%EC%A7%84-%EC%B5%9C%EC%A0%81%ED%99%94-(SEO)>)
 - [문서에디터 (react‐draft‐wysiwyg)](<https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-%EB%AC%B8%EC%84%9C%EC%97%90%EB%94%94%ED%84%B0-(react%E2%80%90draft%E2%80%90wysiwyg)>)
