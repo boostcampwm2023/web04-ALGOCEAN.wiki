@@ -65,6 +65,7 @@
 - [[지은] axios interceptor를 통해 사용자 인증 유지하기](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-axios-interceptor%EB%A5%BC-%ED%86%B5%ED%95%B4-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%9D%B8%EC%A6%9D-%EC%9C%A0%EC%A7%80%ED%95%98%EA%B8%B0)
 - [[지은] 네가 구운 쿠키~🍪🎵 나는 저장 못하지 (Cross origin에서 쿠키 다루기)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-%EB%84%A4%EA%B0%80-%EA%B5%AC%EC%9A%B4-%EC%BF%A0%ED%82%A4~%F0%9F%8D%AA%F0%9F%8E%B5%C2%A0%EB%82%98%EB%8A%94-%EC%A0%80%EC%9E%A5-%EB%AA%BB%ED%95%98%EC%A7%80-(Cross-origin%EC%97%90%EC%84%9C-%EC%BF%A0%ED%82%A4-%EB%8B%A4%EB%A3%A8%EA%B8%B0))
 - [[지은&지호] styled‐component : ThemeProvider](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80&%EC%A7%80%ED%98%B8%5D-styled%E2%80%90component-:-ThemeProvider)
+- [[지호] 검색 엔진 최적화 (SEO)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-%EA%B2%80%EC%83%89-%EC%97%94%EC%A7%84-%EC%B5%9C%EC%A0%81%ED%99%94-(SEO))
 - [[지호] 문서에디터 (react‐draft‐wysiwyg)](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-%EB%AC%B8%EC%84%9C%EC%97%90%EB%94%94%ED%84%B0-(react%E2%80%90draft%E2%80%90wysiwyg))
 - [[지호] Vite Proxy 설정](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-Vite-Proxy-%EC%84%A4%EC%A0%95)
 - [[지호] 임시글 저장](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%ED%98%B8%5D-%EC%9E%84%EC%8B%9C%EA%B8%80-%EC%A0%80%EC%9E%A5)
