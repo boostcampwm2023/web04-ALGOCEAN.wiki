@@ -51,6 +51,7 @@
 
 <details>
 <summary>more</summary>
+
 - [prisma transaction 공식문서 정리](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-prisma-transaction-%EA%B3%B5%EC%8B%9D%EB%AC%B8%EC%84%9C-%EC%A0%95%EB%A6%AC)
 - [MySQL 보안설정](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-MySQL-%EB%B3%B4%EC%95%88%EC%84%A4%EC%A0%95)
 - [Prisma ORM 쿼리 최적화](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%ED%83%9C%ED%98%B8%5D-Prisma-ORM-%EC%BF%BC%EB%A6%AC-%EC%B5%9C%EC%A0%81%ED%99%94)
@@ -79,6 +80,7 @@
 
 <details>
 <summary>more</summary>
+
 - [Github Merge 에러](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-Github-Merge-%EC%97%90%EB%9F%AC)
 - [Outlet을 활용한 중첩 라우팅 구현](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-Outlet%EC%9D%84-%ED%99%9C%EC%9A%A9%ED%95%9C-%EC%A4%91%EC%B2%A9-%EB%9D%BC%EC%9A%B0%ED%8C%85-%EA%B5%AC%ED%98%84)
 - [잊을만 하면 나타나는 전남친 같은 놈 CORS](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-%EC%9E%8A%EC%9D%84%EB%A7%8C-%ED%95%98%EB%A9%B4-%EB%82%98%ED%83%80%EB%82%98%EB%8A%94-%EC%A0%84%EB%82%A8%EC%B9%9C-%EA%B0%99%EC%9D%80-%EB%86%88-CORS)
@@ -94,6 +96,7 @@
 
 <details>
 <summary>more</summary>
+
 - [nginx에 FE 배포](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-nginx%EC%97%90-FE-%EB%B0%B0%ED%8F%AC)
 - [jenkins 구성](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-jenkins-%EA%B5%AC%EC%84%B1)
 - [nginx 로그 간단 분석](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%8A%B9%EA%B7%9C%5D-nginx-%EB%A1%9C%EA%B7%B8-%EA%B0%84%EB%8B%A8-%EB%B6%84%EC%84%9D)
