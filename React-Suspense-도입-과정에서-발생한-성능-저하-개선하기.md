@@ -1,21 +1,22 @@
 ## 로딩 기능을 도입했을 때 발생한 문제점
 
+<br/>
+
 알고션 페이지는 SPA (Single Page Application) 특성상 <br/>
-데이터 fetching으로 인해 화면이 깜빡이는 것을 막기 위해 로딩 상태에서는 로딩 화면을 보여줍니다.
+동적 데이터 fetching으로 인한 CLS (Cumulative Layout Shift)을 막기 위해 **로딩 상태에서는 로딩 화면을 보여줍니다.**
 
 <br/>
 
-이러한 로딩 상태를 제어하는 로직은 아래 코드와 같이 조건문을 통한 **명령형 프로그래밍 방식**으로 작성되었습니다.
-
-<br/>
+기존에 로딩 상태를 제어하는 로직은 <br/>
+아래 코드와 같이 조건문을 통한 **명령형 프로그래밍 방식**으로 작성되었습니다.
 
 이는 고질적인 명령형 프로그래밍 방식의 문제로 이어졌습니다.<br/>
-바로 상황이 다양해 질수록 코드가 점점 지저분해지고 복잡해 진다는 것이었습니다.
+바로 **상황이 다양해 질수록 코드가 점점 지저분해지고 복잡해 진다는 것**이었습니다.
 
 <br/>
 
 ```jsx
-// 당시의 컴포넌트의 로직을 간략하게 정리한 예시
+// 명령형 방식으로 로딩 상태를 제어하는 컴포넌틀 로직
 const MyComponent = () => {
   const [isLoading, setIsLoading] = useState(false);
   const [data, setData] = useState(null);
@@ -42,73 +43,45 @@ const MyComponent = () => {
 };
 ```
 
-현재 코드에서 데이터 fetching 로직을 하나만 더 추가해도 아래 코드와 같이 이렇게나 복잡해 집니다.
+<br/>
 
-```jsx
-// 25줄에서 40줄로 늘어나는 매직.. 😱
-const MyUnhappyComponent = () => {
-  const [isLoading1, setIsLoading1] = useState(false);
-  const [data1, setData1] = useState(null);
+당시 알고션 페이지는 실제로 동작하는 컴포넌트라는 특성상<br/>
+예시보다 훨씬 더 지저분하고 복잡한 로직을 가지고 있었습니다. 🥲
 
-  const [isLoading2, setIsLoading2] = useState(false);
-  const [data2, setData2] = useState(null);
+앞으로 페이지 기능이 확장되는 것을 고려해 봤을 때<br/>
+데이터 fetching 기능이 추가될수록 로딩 상태를 관리하는 로직은 점점 더 복잡해질 것이 확실했으며,<br/>
+이는 결국 **유지보수에 큰 문제가 되리라 판단**했습니다.
 
-  const updateData1 = async () => {
-    if (isLoading1) return;
+따라서 로딩과 관련된 로직을 컴포넌트와 분리하여 선언적으로 다루기 위해 `Suspense`를 도입하기로 결정했습니다.
 
-    setIsLoading1(() => true);
-    const data = await getServerData1();
-    setData1(() => data);
-    setIsLoading1(() => false);
-  };
+<br/>
+<br/>
 
-  const updateData2 = async () => {
-    if (isLoading2) return;
+<details>
+<summary><h3>Suspense란?</h3></summary>
 
-    setIsLoading2(() => true);
-    const data = await getServerData2();
-    setData2(() => data);
-    setIsLoading2(() => false);
-  };
 
-  useEffect(() => {
-    updateData1();
-    updateData2();
-  }, []);
+Suspense는 Suspense 컴포넌트 내부에서 발생한 Promise를 catch하여<br/>
+해당 Promise가 resolve 되기 전까지 컴포넌트의 렌더링을 잠시 멈추고<br/>
+대체 컴포넌트를 보여줄 수 있게 해주는 기능을 제공합니다. 
+</details>
+### Suspense란?
 
-  return (
-    <>
-      {isLoading1 && <Loading />}
-      {!isLoading1 && data1 && <ChildComponent data={data1} />}
-      {isLoading2 && <Loading />}
-      {!isLoading2 && data2 && <ChildComponent data={data2} />}
-    </>
-  );
-};
-```
 
-실제로 당시 알고션 페이지는 실제 동작하는 컴포넌트 특성상 예시보다 훨씬 더 지저분하고 복잡한 로직을 가지고 있었습니다.
+<br/>
 
-앞으로 페이지 기능이 확장되는 것을 고려해 봤을 때 데이터 fetching 기능이 추가될수록 로딩 상태를 관리하는 로직은 **해저 3만리** 마냥 깊어질 것이 확실했으며, 이는 결국 유지보수에 큰 문제가 되리라 판단했습니다.
+이러한 Suspense의 특성과 데이터를 fetching하는 동안 Promise를 throw하는 비동기 데이터 관리 라이브러리를 함께 이용하면<br/>
+선언적으로 로딩 로직을 구현할 수 있게 됩니다.
 
-따라서 로딩과 관련된 로직을 컴포넌트와 분리하여 선언적으로 다루기 위해 Suspense를 도입하기로 결정했습니다.
+<br/>
 
-## Suspense란?
+### Suspense 도입 방법
 
-Suspense는 Suspense 컴포넌트 내부에서 발생한 Promise를 catch하여, 해당 Promise가 resolve 되기 전까지 컴포넌트의 렌더링을 잠시 멈추고 대체 컴포넌트를 보여줄 수 있게 해주는 기능을 제공합니다. 
-
-이러한 Suspense의 특성과 데이터를 fetching하는 동안 Promise를 throw하는 비동기 데이터 관리 라이브러리를 함께 이용하면 선언적으로 로딩 로직을 구현할 수 있게 됩니다.
-
-## Suspense 도입 방법
-
-React Suspense와 React-Query를 이용하여 다음과 같이 로딩 로직을 분리했습니다.
+`React Suspense`와 `React-Query`를 이용하여 다음과 같이 로딩 로직을 분리했습니다.
 
 > React v.18 이상, React-Query v5 버전
-> 
-- **왜 React Query?**
 
 ```jsx
-// 많이 깔끔해졌죠?
 const MySuspenseComponent = () => {
   const { data: data1 } = useSuspenseQuery({
     queryKey: ["DATA_1"],
@@ -129,23 +102,71 @@ const MySuspenseComponent = () => {
 };
 ```
 
-React-Query에서 기본 제공되는 메서드로 데이터 fetching 로직을 구현한 후, 로딩 처리가 필요한 컴포넌트 상단에 선언적으로 Suspense를 감싸주어 데이터를 fetching이 이루어지는 동안 Suspense가 알아서 로딩 화면을 보여주게 됩니다. 
+React-Query에서 기본 제공되는 메서드로 데이터 fetching 로직을 구현한 후<br/>
+로딩 처리가 필요한 컴포넌트 상단에 선언적으로 Suspense를 감싸주어<br/>
+데이터를 fetching이 이루어지는 동안 Suspense가 알아서 로딩 화면을 보여주게 됩니다. 
 
-이렇게 Suspense에 로딩과 관련된 로직을 위임하면 컴포넌트는 아무리 데이터 fetching이 많아지더라도 더 이상 로딩 상태 로직이 복잡해 질까봐 걱정하지 않아도 됩니다. 즉 **완전한 관심사 분리가 이루어지면서 개발 효율성이 증가하게 됩니다.**
+<br/>
 
-- 코드가 늘어지는 것을 과감하게 빼자.
-- 긴 코드가 스파게티로 바뀌게 효과를 주자
-- 복잡한 코드를 관리하게 쉽게 바꿨다.
-- Suspense에 대한 한줄 설명이 잘 와닿지 않았다. Suspense를 딱 짚고 넘어가면 좋을 것 같다.
-- 수박 껍질 느낌이 있다.
-- 3분 12초
+이렇게 Suspense에 로딩과 관련된 로직을 위임하면<br/>
+컴포넌트는 아무리 데이터 fetching이 많아지더라도 더 이상 로딩 상태 로직이 복잡해 질까봐 걱정하지 않아도 됩니다.
 
-## Suspense로 인한 Waterfall 해결하기
+즉 **완전한 관심사 분리가 이루어지면서 개발 효율성이 증가하게 됩니다.**
 
-위와 같이 Suspense를 통해 로딩 로직을 선언적으로 분리 하는데는 성공했으나  데이터 fetching이 동기적으로 발생하는 Waterfall 현상이 일어났으나, 시간 관계상 해당 문제를 해결한 과정은 저희 팀 노션에서 확인해주시길 바란다.
+<br/>
+<br/>
 
-### Waterfall 문제 해결
+## Suspense로 인해 발생한 성능 저하 : Waterfall 해결하기
 
-## Suspense 도입 결과
+Suspense를 도입하자, 또다른 예상치 못한 문제가 발생했습니다.<br/>
+Waterfall 현상이 발생한다는 것이었습니다.​
 
-이렇게 Suspense를 통해 명령형 로딩 로직을 선언형으로 변경하여 컴포넌트 로직이 필요 이상으로 복잡해지는 것을 미연에 방지하고 코드 가독성을 증가하여 개발의 유지보수성을 크게 높일 수 있었다.
+### Waterfall 현상이란​
+
+데이터 fetching이 폭포처럼 순차적으로 일어나는 것을 의미합니다.
+
+Suspense 내부 데이터 fetching을 실행했을 때,​<br/>
+동시에 실행될 것이라는 예측과 달리 아래 그림과 같이 순차적으로 실행되었습니다.​
+
+이는 모든 데이터 로딩이 완료될 때까지의 시간이<br/>
+극단적으로 길어지는 성능 저하 문제로 이어졌습니다.
+
+
+### Waterfall 현상 발생 원인
+
+Waterfall 현상이 발생했던 원인은<br/>
+Suspense가 Promise resolve 될 때 까지 모든 후순위 작업을 일시중지하기 때문이었습니다.
+
+Suspense 특성으로 인해 해당 컴포넌트 내부의 API들이 순차적으로 실행되었고<br/>
+곧 Waterfall 현상으로 이어졌습니다.
+
+랜더링이 완료되기 까지의 시간을 극단적으로 늘어났습니다.
+따라서 순차적 호출을 제거하여 랜더링 속도를 개선할 필요가 있었습니다.
+
+<br/>
+
+### Waterfall 현상을 제거하여 랜더링 속도 개선하기
+
+Waterfall 현상을 제거하기 위한 방법으로는 2가지가 있었습니다.​
+
+하나는 react query에서 기본 제공되는 useSuspenseQueries 메서드를 이용하는 것이며,​<br/>
+다른 하나는 Suspense당 하나의 비동기만 담당하도록 API를 각 다른 Suspense로 감싸주는 것이었습니다.​
+
+이 중 useSuspenseQueries를 이용하여 문제를 해결하는 방법이 가독성 측면에서 우수하다고 판단하여​
+해당 방법으로 Waterfall 현상을 해결했습니다.
+
+### 개선 결과
+
+useSuspenseQueries를 적용한 결과​<br/>
+모든 데이터 fetching이 비동기적으로 실행되면서<br/>
+사진과 같이 랜더링 시간을 단축할 수 있었습니다.​
+
+​
+
+ (✅ 애니메이션)​
+
+​
+
+이처럼 트러블 슈팅을 통해 Suspense 내부 동작 방식에 이해 이해하고,​
+
+이를 바탕으로 성능을 개선할 수 있었던 경험을 공유드리며 마치도록 하겠습니다. 감사합니다.
