@@ -60,26 +60,33 @@ const MyComponent = () => {
 <details>
 <summary><h3>Suspense란?</h3></summary>
 
-
 Suspense는 Suspense 컴포넌트 내부에서 발생한 Promise를 catch하여<br/>
 해당 Promise가 resolve 되기 전까지 컴포넌트의 렌더링을 잠시 멈추고<br/>
 대체 컴포넌트를 보여줄 수 있게 해주는 기능을 제공합니다. 
-</details>
-### Suspense란?
-
-
-<br/>
 
 이러한 Suspense의 특성과 데이터를 fetching하는 동안 Promise를 throw하는 비동기 데이터 관리 라이브러리를 함께 이용하면<br/>
 선언적으로 로딩 로직을 구현할 수 있게 됩니다.
 
 <br/>
 
+Suspense에 로딩과 관련된 로직을 위임하면<br/>
+컴포넌트는 아무리 데이터 fetching이 많아지더라도 더 이상 로딩 상태 로직이 복잡해 질까봐 걱정하지 않아도 됩니다.
+
+즉 **완전한 관심사 분리가 이루어지면서 개발 효율성이 증가하게 됩니다.**
+
+</details>
+
+
 ### Suspense 도입 방법
 
+> React v.18 이상, React-Query v5 버전
 `React Suspense`와 `React-Query`를 이용하여 다음과 같이 로딩 로직을 분리했습니다.
 
-> React v.18 이상, React-Query v5 버전
+React-Query에서 기본 제공되는 메서드로 데이터 fetching 로직을 구현한 후<br/>
+로딩 처리가 필요한 컴포넌트 상단에 선언적으로 Suspense를 감싸주어<br/>
+데이터를 fetching이 이루어지는 동안 Suspense가 알아서 로딩 화면을 보여주게 됩니다. 
+
+
 
 ```jsx
 const MySuspenseComponent = () => {
@@ -102,16 +109,7 @@ const MySuspenseComponent = () => {
 };
 ```
 
-React-Query에서 기본 제공되는 메서드로 데이터 fetching 로직을 구현한 후<br/>
-로딩 처리가 필요한 컴포넌트 상단에 선언적으로 Suspense를 감싸주어<br/>
-데이터를 fetching이 이루어지는 동안 Suspense가 알아서 로딩 화면을 보여주게 됩니다. 
 
-<br/>
-
-이렇게 Suspense에 로딩과 관련된 로직을 위임하면<br/>
-컴포넌트는 아무리 데이터 fetching이 많아지더라도 더 이상 로딩 상태 로직이 복잡해 질까봐 걱정하지 않아도 됩니다.
-
-즉 **완전한 관심사 분리가 이루어지면서 개발 효율성이 증가하게 됩니다.**
 
 <br/>
 <br/>
