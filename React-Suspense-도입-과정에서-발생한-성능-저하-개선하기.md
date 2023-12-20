@@ -55,6 +55,7 @@ const MyComponent = () => {
 따라서 로딩과 관련된 로직을 컴포넌트와 분리하여 선언적으로 다루기 위해 `Suspense`를 도입하기로 결정했습니다.
 
 <br/>
+
 ### Suspense란?
 
 Suspense는 Suspense 컴포넌트 내부에서 발생한 Promise를 catch하여<br/>
