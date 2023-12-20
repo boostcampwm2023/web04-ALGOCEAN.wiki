@@ -78,7 +78,7 @@
 
 ### 지은
 
-- [React Suspense 도입 과정에서 발생한 성능 저하 개선하기](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/Suspense)
+- [React Suspense 도입 과정에서 발생한 성능 저하 개선하기](https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/React-Suspense-%EB%8F%84%EC%9E%85-%EA%B3%BC%EC%A0%95%EC%97%90%EC%84%9C-%EB%B0%9C%EC%83%9D%ED%95%9C-%EC%84%B1%EB%8A%A5-%EC%A0%80%ED%95%98-%EA%B0%9C%EC%84%A0%ED%95%98%EA%B8%B0)
 - [네가 구운 쿠키~🍪🎵 나는 저장 못하지 (Cross origin에서 쿠키 다루기)](<https://github.com/boostcampwm2023/web04-ALGOCEAN/wiki/%5B%EC%A7%80%EC%9D%80%5D-%EB%84%A4%EA%B0%80-%EA%B5%AC%EC%9A%B4-%EC%BF%A0%ED%82%A4~%F0%9F%8D%AA%F0%9F%8E%B5%C2%A0%EB%82%98%EB%8A%94-%EC%A0%80%EC%9E%A5-%EB%AA%BB%ED%95%98%EC%A7%80-(Cross-origin%EC%97%90%EC%84%9C-%EC%BF%A0%ED%82%A4-%EB%8B%A4%EB%A3%A8%EA%B8%B0)>)
 
 <details>
